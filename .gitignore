@@ -1,0 +1,30 @@
+# Build output
+build/
+cmake-build-*/
+compile_commands.json
+
+# GLFW is a submodule, Vulkan comes from SDK
+dependencies/vulkan/
+
+# Compiled binaries and objects
+*.o
+*.a
+*.dylib
+vk_renderer
+main
+
+# macOS
+.DS_Store
+*.dSYM/
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+*~
+
+# Vulkan shader compiled output
+*.spv
+
+# Logs
+*.log
